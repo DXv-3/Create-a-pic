@@ -1,0 +1,8 @@
+{
+  "name": "Higgsfield AI Studio Clone",
+  "description": "A professional AI Video Generation platform featuring the 'Character Locker' consistency engine, cinematic camera presets, and high-fidelity video synthesis powered by Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

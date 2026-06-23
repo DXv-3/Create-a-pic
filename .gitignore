@@ -1,0 +1,66 @@
+node_modules/
+dist/
+.turbo/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+data/
+tmp/
+.env
+.env.local
+.env.cloudflare
+.env.*
+.DS_Store
+.playwright/
+.playwright-mcp/
+.vite/
+apps/api/data/
+apps/api/tmp/
+apps/web/.vite/
+
+# Python
+__pycache__/
+*.pyc
+
+# Build artifacts
+.next/
+**/.vitepress/cache/
+out/
+coverage/
+*.tsbuildinfo
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+
+# IDE / tool scratch
+CLAUDE.md
+CONTEXT.md
+.claude/
+.superpowers/
+docs/*
+!docs/COMMUNITY_GUIDE.md
+PRD.md
+
+# Ad-hoc test screenshots and reports
+test-*.png
+!tests/fixtures/*.png
+stirling-pdf-*.png
+settings-*.png
+layout-*.png
+audit_report.md
+docs/SECURITY_AUDIT_REPORT.md
+docs/QA_REPORT*.md
+.worktrees/
+.release-version
+.models
+.local-wiki/
+.mcp.json
+tests/benchmark/bench-limits-results-mac.jsonl
+.superpowers/
+scripts/setup-cloudflare-email.sh
+apps/videos
+remotion/
+demo
